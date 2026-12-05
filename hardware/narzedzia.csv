@@ -1,0 +1,41 @@
+Narzędzie / materiał,Priorytet,Mam,Do czego,Czego szukać,Cena (zł),Zamówienie / uwagi
+"Stacja lutownicza regulowana, min. 60 W",Wymagane,tak,"Lutowanie XT60, goldpinów, przewodów 14 AWG",Allegro: stacja lutownicza regulowana 60W,"95,00","Stacja WEP 936 60 W, Allegro 7722061110"
+"Cyna lutownicza 0,8 mm z topnikiem",Wymagane,tak,Lutowanie elektroniki i złączy,"Allegro: cyna 0,8 mm SN60PB40 lub bezołowiowa","37,04","Zestaw 4 el. (cyna, kalafonia, pasta, kwas), Allegro 15130016832. Kwasu nie używaj do elektroniki"
+Topnik żelowy,Przydatne,tak,"Lutowanie pinów czujników, poprawki",Allegro: topnik żelowy do lutowania,,Kalafonia i pasta są w zestawie z cyną
+Plecionka do odsysania cyny,Przydatne,tak,Poprawki i błędy lutowania,Allegro: plecionka rozlutownicza 2 mm,"7,99","ZD-180 2 mm × 1,5 m, Allegro 7913159524"
+Pęseta (najlepiej ESD),Przydatne,tak,"Drobne elementy, piny",Allegro: pęseta precyzyjna ESD,,
+Trzecia ręka lub imadełko do płytek,Przydatne,tak,Przytrzymanie płytki podczas lutowania,Allegro: trzecia ręka z lupą,"29,50","Trzecia ręka z lupą LED, Allegro 17545799361"
+Multimetr cyfrowy z testem ciągłości,Wymagane,tak,"Pomiar napięć, ciągłość, brak zwarć",Allegro: multimetr cyfrowy z buzzerem,,
+Szczypce do ściągania izolacji,Wymagane,tak,Przewody 14–22 AWG,Allegro: ściągacz izolacji automatyczny,,
+Szczypce tnące boczne,Wymagane,tak,"Cięcie przewodów, nóżek, opasek",Allegro: szczypce tnące boczne,,
+"Rurki termokurczliwe, zestaw 2–10 mm",Wymagane,tak,Izolacja lutów XT60 i przewodów,Allegro: zestaw rurek termokurczliwych,"24,29","Zestaw 270 szt. z klejem, Allegro 17619631049"
+Opalarka lub zapalniczka,Wymagane,tak,Obkurczanie rurek,Zapalniczka wystarczy,,
+Taśma izolacyjna,Przydatne,nie,Doraźne zabezpieczenia,Allegro: taśma izolacyjna PCV,,
+Wkrętaki krzyżakowe PH0 i PH1,Wymagane,tak,Śruby M3 i obudowy,Allegro: zestaw wkrętaków precyzyjnych,"9,59","PH0 3,26 + PH1 6,33, Allegro 16981515129 i 18744296762"
+"Klucze imbusowe 1,5–4 mm",Wymagane,tak,Śruby w piastach kół i uchwytach silników,Allegro: zestaw kluczy imbusowych,,
+"Klucz nasadowy 5,5 mm do nakrętek M3",Wymagane,nie,Dokręcanie tulejek i nakrętek,"Allegro: klucz nasadowy 5,5 mm",,
+Wiertarka lub wkrętarka + wiertła 3–9 mm,Wymagane,tak,"Otwory w pleksi pod silniki, śruby i zderzak",Allegro: wiertła do plastiku zestaw,,
+Nożyk do pleksi (skryber) lub piła włosowa,Wymagane,tak,Docięcie płyty 30×20 do ok. 20×26 cm,Allegro: nożyk do pleksi,,
+Pilnik i papier ścierny 120–400,Przydatne,tak,Wygładzenie krawędzi pleksi,"Allegro: pilnik płaski, papier ścierny",,
+Suwmiarka,Przydatne,tak,Pomiary otworów i rozstawu,Allegro: suwmiarka cyfrowa,,
+"Linijka, kątownik, marker lub ołówek",Wymagane,tak,Rozmieszczenie otworów na płycie,Allegro: kątownik 30 cm,,
+Ścisk stolarski,Przydatne,tak,Mocowanie pleksi podczas cięcia i wiercenia,Allegro: ścisk stolarski 150 mm,,
+Pasek rzep do akumulatora,Wymagane,tak,Mocowanie LiPo na płycie,Allegro: pasek na rzep do akumulatora,,
+Taśma dwustronna montażowa,Przydatne,tak,Mocowanie lekkich elementów,Allegro: taśma dwustronna piankowa,,
+Podstawka pod robota (koła w powietrzu),Wymagane,tak,Bezpieczne pierwsze testy napędu,"Pudełko lub klocki z wnęką, zrób sam",,
+Okulary ochronne,Wymagane,tak,"Lutowanie, wiercenie, cięcie pleksi",Allegro: okulary ochronne,,
+Mata lutownicza ognioodporna,Przydatne,tak,Ochrona stołu,Allegro: mata do lutowania silikonowa,"44,08","Mata silikonowa 35×25 cm, Allegro 8454796820"
+Ognioodporna podkładka do ładowania LiPo,Wymagane,tak,Ładowanie pakietu w torbie na niepalnej powierzchni,Allegro: płytka ceramiczna lub kamienna,,
+Gamepad USB lub Bluetooth,Wymagane,tak,Teleoperacja i nagrywanie danych treningowych,Allegro: gamepad Bluetooth do PC,,"Speedlink RAIT SL-650010-BK, przewodowy USB"
+Czytnik kart microSD USB,Wymagane,nie,Wgrywanie systemu na kartę Pi,Allegro: czytnik kart microSD USB,,
+"Kabel micro-HDMI – HDMI, monitor i klawiatura",Przydatne,tak,Pierwsza konfiguracja Pi 5 bez SSH,Allegro: kabel micro HDMI HDMI 1 m,,
+Router Wi-Fi 5 GHz / sieć domowa,Wymagane,tak,Połączenie robota z komputerem,Masz w domu,,
+Zasilacz laboratoryjny 0–30 V (lub ISDT 608AC jako zasilacz),Przydatne,nie,Testy bez akumulatora; ISDT ma tryb zasilacza 1–30 V 5 A,Allegro: zasilacz laboratoryjny 30V 5A,,
+Żarówka samochodowa 24 V lub rezystor mocy,Przydatne,nie,Test obciążenia przetwornicy i zasilania,Allegro: żarówka 24V 21W,,
+Analizator stanów logicznych USB 8 kanałów,Opcjonalne,nie,Diagnoza I2C i UART,Allegro: analizator logiczny USB 24MHz,,
+Komputer z Ubuntu 24.04 lub WSL2,Wymagane,tak,"Flashowanie ESP32, ROS2, podgląd danych",Masz komputer Intel i5 16 GB,,
+Konto RunPod z doładowaniem,Wymagane,tak,Trening modelu na GPU,runpod.io,,
+"Pudełko na drobiazgi, etykiety i marker",Przydatne,tak,"Porządek przy montażu, opisy kabli","Allegro: organizer na śrubki, etykiety",,
+Zestaw grotów lutowniczych 900M ×6,Przydatne,tak,"Dobór grotu: szeroki do XT60, cienki do pinów",Allegro 8353487868,"36,80",Zamówione
+Wkrętak płaski SL3 × 75 mm,Przydatne,tak,"Zaciski, listwy, drobne regulacje",Allegro 16981515770,"3,26",Zamówione
+Wysyłka Allegro (zakupy narzędzi),—,tak,Koszty dostawy,—,"32,85","3 paczki po 10,95 zł (pierwsza z Smart! bez opłaty)"

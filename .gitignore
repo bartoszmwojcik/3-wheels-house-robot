@@ -1,0 +1,20 @@
+# Dane treningowe i modele (duże pliki trzymaj poza gitem)
+training/data/
+training/runs/
+*.onnx
+*.pt
+*.bag
+*.mcap
+# Python / build
+__pycache__/
+*.pyc
+.venv/
+build/
+install/
+log/
+# Pliki tymczasowe LaTeX/pandoc
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store

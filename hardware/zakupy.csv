@@ -1,0 +1,45 @@
+Część,Szt.,Indeks / szukaj,Sklep,Zł / szt.,Razem zł,Kupione,Dział,Uwagi
+Silnik Pololu 37D 24V 150:1 + enkoder,2,PLL-17550 (Pololu 4697),Botland,"239,00","478,00",tak,Napęd,Zamówione
+Koła 90×10 mm czarne,2,PLL-00454 (Pololu 1435),Botland,"35,90","71,80",tak,Napęd,"Zamówione ×2 (71,80 zł)"
+Aluminiowy hub mocujący 6 mm M3 (2 szt.),1,PLL-01838 (Pololu 1999),Botland,"48,90","48,90",tak,Napęd,Zamówione
+Mocowania aluminiowe do silników 37D (2 szt.),1,PLL-02343 (Pololu 1084),Botland,"44,90","44,90",tak,Napęd,Zamówione
+"Ball Caster 1"" plastikowy",1,Pololu 2691,Botland,"19,90","19,90",tak,Napęd,Zamówione. Może się zacinać na progu 2 cm – plan B: kółko skrętne Ø50–60 mm z Allegro
+Sterownik silnika Pololu G2 24v13,2,Pololu 2992,Botland,"159,00","318,00",tak,Sterowanie,Zamówione ×2 (318 zł)
+Raspberry Pi 5 4GB,1,RPI-23904,Botland,"539,90","539,90",tak,Sterowanie,Zamówione
+Raspberry Pi Active Cooler,1,RPI-23925,Botland,"24,90","24,90",tak,Sterowanie,Zamówione
+Karta microSD Goodram RIVAL M3AA 64GB A2 V30,1,Goodram RIVAL M3AA 64GB,Botland,"129,00","129,00",tak,Sterowanie,Zamówione
+ESP32-S3-DevKitC-1-N8R8,1,SOC-26547,Botland,,,nie,Sterowanie,"Dolny kontroler: PWM, enkodery, ToF, stop awaryjny"
+Lidar 2D LD19 / D500 (zestaw STL-19P),1,DFR-21991,Botland,,,nie,Czujniki,Dostępność zmienna – sprawdź; cena wpływa na budżet
+IMU BNO085 Adafruit 4754,1,Adafruit 4754,Botland,"139,00","139,00",tak,Czujniki,Zamówione
+Czujnik odległości VL53L1X Pololu 3415 (ToF),4,PLL-11842,Botland,"81,90","327,60",tak,Czujniki,"Zamówione ×4 (327,60 zł). Piny przylutuj; każdy potrzebuje GPIO XSHUT"
+Mikrowyłącznik Omron D2HW-A221D (zderzak),4,Allegro 18380389211,Allegro,"9,99","39,96",tak,Czujniki,Zamówione. Krótka dźwignia – zderzak ma naciskać bezpośrednio
+"Akumulator Ovonic LiPo 6S 22,2 V 2800 mAh 150C XT60",1,Allegro 19014274327,Allegro,"184,20","184,20",tak,Zasilanie,"Zamówione, dostawa 3–7 gru"
+Ładowarka ISDT 608AC (powystawowa),1,Allegro 19074376165,Allegro,"218,99","218,99",tak,Zasilanie,Zamówione. Sprawdź po dostawie: kabel sieciowy i gniazdo balansera 7-pin
+"Torba ochronna LiPo Guard 18,5×7,5×6 cm",1,Allegro 14328968155,Allegro,"21,58","21,58",tak,Zasilanie,"Zamówione. Sprawdź, czy akumulator się mieści"
+Tester/alarm napięcia LiPo 1S–8S z buzzerem,1,Allegro 8548779360,Allegro,"9,88","9,88",tak,Zasilanie,"Zamówione. Próg ok. 3,5 V/ogniwo; wtyk balansera do sprawdzenia (XH?)"
+Przetwornica 5 V Pololu D36V50F5 (Pololu 4091),1,PLL-16392,Botland,"259,00","259,00",tak,Zasilanie,Zamówione. Zasila Pi 5 przez GPIO 5 V; PSU_MAX_CURRENT=5000
+Wyłącznik główny kołyskowy czerwony 12/24 V 20 A,1,Allegro 16200364628,Allegro,"7,34","7,34",tak,Zasilanie,"Zamówione. Znamionowo 24 V, pełny pakiet 6S ma 25,2 V – na granicy"
+Gniazdo bezpiecznika 5×20 z przewodami (10 szt.),1,Botland: gniazdo bezpiecznika 5x20 z przewodami,Botland,"10,60","10,60",tak,Zasilanie,Zamówione
+Bezpieczniki szklane 5×20 szybkie WTA 10 A (10 szt.),1,Allegro 16947991990,Allegro,"8,99","8,99",tak,Zasilanie,Zamówione
+Gniazdo XT60 z przewodem,1,KAB-07517,Botland,,,nie,Zasilanie,
+Wtyk XT60 z przewodem 10 cm,2,KAB-07515,Botland,"15,90","31,80",tak,Zasilanie,"Zamówione ×2 (31,80 zł). Sprawdź płeć wtyku względem wtyku akumulatora"
+"Przewód Recoil RS16 2×1,5 mm² (16 AWG), 1 m",2,Allegro 18433247073,Allegro,"2,75","5,50",tak,Zasilanie,"Zamówione ×2 (2 m). To CCA (aluminium miedziowane), nie czysta miedź – na krótkie odcinki ok, ale nie na długie ani wysokoprądowe"
+"Zestaw przewodów justPi 20 cm m-m, ż-ż, m-ż (120 szt.)",1,Botland: justPi 3×40 szt.,Botland,"17,90","17,90",tak,Połączenia,Zamówione
+"Listwa goldpin 1×40 żeńska 2,54 mm (10 szt.)",2,Botland: justPi goldpin żeński 1x40,Botland,"9,90","19,80",tak,Połączenia,"Zamówione ×2 (19,80 zł)"
+Listwa goldpin męska 1×40,2,JUS-20031,Botland,,,nie,Połączenia,
+Płytka uniwersalna 70×90 mm,1,Botland produkt 20271,Botland,,,nie,Połączenia,Hub na ESP32 i złącza czujników
+Pleksi bezbarwna 4 mm 30×20 cm (płyta nośna),1,Allegro 19157382382,Allegro,"13,53","13,53",tak,Mechanika,Zamówione. Wymiar 30×20 cm – przyciąć do ok. 20×26 cm
+Tuleja dystansowa mosiężna 25 mm (10 szt.),1,Botland: tuleja dystansowa 25 mm,Botland,"9,90","9,90",tak,Mechanika,Zamówione. Śruby M3 jeszcze do kupienia (Allegro)
+Kabel Lanberg USB A – USB C 1 m,1,Botland: Lanberg USB-A USB-C 1 m,Botland,"4,90","4,90",tak,Mechanika,Zamówione
+Opaski zaciskowe,1,Allegro: opaski zaciskowe 100 szt.,Allegro,,,tak,Mechanika,Mam w domu
+"Mata piankowa PE 10 mm, 1 m² (zderzak)",1,Allegro 10239722120,Allegro,"13,69","13,69",tak,Mechanika,Zamówione
+Przewody justPi żeńsko-żeńskie 20 cm (40 szt.),1,Botland: justPi ż-ż 20 cm 40 szt.,Botland,"6,50","6,50",tak,Połączenia,Zamówione
+Zasilacz Raspberry Pi 27 W USB-C (czarny),1,Botland: Raspberry Pi 27W USB-C,Botland,"59,90","59,90",tak,Sterowanie,Zamówione – do testów na biurku; w robocie Pi z przetwornicy
+Wysyłka Allegro (Paczkomaty),1,Allegro,Allegro,"95,63","95,63",tak,Inne,Bez wysyłki za czerwony przewód 14 AWG i matę PE (brak danych)
+Przewód silikonowy 14 AWG czerwony TLERK,2,Allegro 17438565221,Allegro,"4,90","9,80",tak,Zasilanie,"Zamówione ×2 (9,80 zł). Czarny dokupiony osobno"
+"Przewód silikonowy 14 AWG czarny, 1 m",2,Allegro 18254250956,Allegro,"7,80","15,60",tak,Zasilanie,"Zamówione ×2 (15,60 zł)"
+"Zestaw rezystorów 1/4 W (m.in. 1,8k, 3,3k, 12k, 100k, 4,7k)",1,Allegro: zestaw rezystorów 1/4W 1%,Allegro,,,nie,Z książki,"Dzielniki enkoderów i pomiaru baterii, pull-upy I2C"
+Rezystor mocy 10 Ω / 5 W,1,Allegro: rezystor 10R 5W,Allegro,,,nie,Z książki,Obciążenie testowe przetwornicy 5 V
+Kondensatory elektrolityczne 470 µF / 35 V + ceramiczne 100 nF,1,"Allegro: kondensator 470uF 35V, 100nF",Allegro,,,nie,Z książki,2 szt. 470 µF przy sterownikach G2; 100 nF na ADC
+"Zestaw śrub i tulejek M2 / M2,5",1,Allegro: zestaw tulejek dystansowych M2.5 i M2,Allegro,,,nie,Z książki,"Pi 5, lidar, IMU i ToF nie mają otworów M3"
+Bezpiecznik samochodowy ATC 15 A + oprawa (upgrade),1,Allegro: oprawa bezpiecznika ATC + ATC 15A,Allegro,,,nie,Z książki,Zalecany zamiennik bezpiecznika szklanego (rozdz. 7.2)
